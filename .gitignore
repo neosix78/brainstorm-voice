@@ -1,0 +1,19 @@
+# Python / Gateway
+gateway/.venv/
+gateway/__pycache__/
+gateway/**/__pycache__/
+gateway/*.pyc
+gateway/.env
+gateway/.pytest_cache/
+
+# Android / Gradle
+android/.gradle/
+android/.idea/
+android/local.properties
+android/build/
+android/app/build/
+android/*.iml
+android/captures/
+gateway/.env.bak*
+__pycache__/
+*.pyc
